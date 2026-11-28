@@ -1,0 +1,15 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app/app
+      - ./tests:/app/tests
+      - db_data:/app/data
+    environment:
+      - APP_DEBUG=true
+      - APP_DB_URL=sqlite+aiosqlite:///./data/users.db
+
+volumes:
+  db_data:
