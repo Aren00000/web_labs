@@ -120,11 +120,11 @@ curl -X DELETE http://localhost:8000/users/1 -H "Authorization: Bearer ADMIN_TOK
 
 ### Скриншот 1 — Регистрация и логин (получение JWT)
 
-![Аутентификация](screenshots/auth.png)
+![Аутентификация](screens/auth.png)
 
 ### Скриншот 2 — Профиль: 401 без токена, 200 с токеном, обновление bio
 
-![Профиль](screenshots/profile.png)
+![Профиль](screens/profile.png)
 
 ### Скриншот 3 — CRUD: список, 403 для обычного юзера, 204 для админа
 
