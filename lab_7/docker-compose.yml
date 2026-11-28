@@ -1,0 +1,18 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app/app
+      - ./migrations:/app/migrations
+      - db_data:/app/data
+    environment:
+      - APP_DEBUG=true
+      - APP_DB_URL=sqlite+aiosqlite:///./data/users.db
+      - APP_SECRET_KEY=lab7-super-secret-key
+      - APP_TOKEN_EXPIRE_MINUTES=60
+      - APP_SLOW_QUERY_MS=1
+
+volumes:
+  db_data:
